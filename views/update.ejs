@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <title>Update Todo</title>
+</head>
+<body class="flex items-center justify-center">
+<form action="/update/<%= id %>" method="POST" class="flex items-center mt-10 gap-3 bg-white shadow-md p-4 rounded-xl w-full max-w-md">
+  <!-- Input -->
+  <input 
+    type="text" 
+    name="updatetask" 
+    placeholder="Update your task..." 
+    maxlength="30"
+    class="flex-grow px-4 py-2 border rounded-lg focus:ring-2 focus:ring-indigo-500 focus:outline-none text-gray-700"
+  >
+
+  <!-- Button -->
+  <button 
+    type="submit" 
+    class="px-5 py-2 bg-indigo-600 text-white font-semibold rounded-lg hover:bg-indigo-700 transition duration-200 shadow-md"
+  >
+    Update
+  </button>
+</form>
+
+</body>
+</html>
